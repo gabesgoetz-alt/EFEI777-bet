@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EFEI777.bet — Apostas Universitárias</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<!-- Cole o CSS aqui dentro de <style></style> -->
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <span class="logo-efei">EFEI</span><span class="logo-777">777</span><span class="logo-bet">.bet</span>
+  </div>
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showPage('home')">🏠 Início</button>
+    <button class="nav-tab" onclick="showPage('bets')">🎯 Apostas</button>
+    <button class="nav-tab" onclick="showPage('roulette')">🎰 Roleta</button>
+  </div>
+  <div class="nav-right">
+    <div class="balance-pill">
+      <span class="balance-label">Saldo</span>
+      <span id="balance-display">R$ 250,00</span>
+    </div>
+    <button class="btn-login">Entrar</button>
+  </div>
+</nav>
+
+<!-- ===== HOME PAGE ===== -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-badge">🔥 APOSTAS UNIVERSITÁRIAS AO VIVO</div>
+    <h1><span class="blue">EFEI</span><span class="red">777</span><span class="blue">.bet</span></h1>
+    <p class="hero-sub">A maior plataforma de apostas da engenharia</p>
+    <div class="hero-stats" style="position:relative;z-index:1;">
+      <div class="hero-stat">
+        <div class="hero-stat-num" id="stat-online">348</div>
+        <div class="hero-stat-label">Online agora</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">R$12.8K</div>
+        <div class="hero-stat-label">Apostado hoje</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">24</div>
+        <div class="hero-stat-label">Apostas ativas</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-grid">
+    <div class="main-content">
+      <!-- APOSTAS EM DESTAQUE -->
+      <div class="panel shimmer-border">
+        <div class="panel-header">
+          <div class="panel-title">Apostas em Destaque</div>
+          <span class="live-badge">LIVE</span>
+        </div>
+        <div class="featured-bets">
+          <div class="bet-card" onclick="openBetModal('Vai ter peixe no RU hoje?', 1.85, 2.10)">
+            <div class="bet-category">🍽️ RU</div>
+            <div class="bet-question">Vai ter peixe no RU hoje?</div>
+            <div class="bet-odds-row">
+              <div class="odd-btn odd-yes" onclick="event.stopPropagation();openBetModal('Vai ter peixe no RU hoje?',1.85,2.10,'SIM')">
+                <span class="odd-label">SIM</span>1.85x
+              </div>
+              <div class="odd-btn odd-no" onclick="event.stopPropagation();openBetModal('Vai ter peixe no RU hoje?',1.85,2.10,'NÃO')">
+                <span class="odd-label">NÃO</span>2.10x
+              </div>
+            </div>
+            <div class="bet-volume"><span>👥 142 apostas</span><span>Vol: R$2.840</span></div>
+          </div>
+          <div class="bet-card" onclick="openBetModal('O Yepes vai xingar alguém na aula?', 1.45, 2.90)">
+            <div class="bet-category">🎓 PROFESSORES</div>
+            <div class="bet-question">O Yepes vai xingar alguém na aula?</div>
+            <div class="bet-odds-row">
+              <div class="odd-btn odd-yes" onclick="event.stopPropagation();openBetModal('O Yepes vai xingar alguém na aula?',1.45,2.90,'SIM')">
+                <span class="odd-label">SIM</span>1.45x
+              </div>
+              <div class="odd-btn odd-no" onclick="event.stopPropagation();openBetModal('O Yepes vai xingar alguém na aula?',1.45,2.90,'NÃO')">
+                <span class="odd-label">NÃO</span>2.90x
+              </div>
+            </div>
+            <div class="bet-volume"><span>👥 287 apostas</span><span>Vol: R$5.210</span></div>
+          </div>
+          <div class="bet-card" onclick="openBetModal('O Zé Henrique vai chegar atrasado?', 1.20, 4.50)">
+            <div class="bet-category">⏰ PONTUALIDADE</div>
+            <div class="bet-question">O Zé Henrique vai chegar atrasado?</div>
+            <div class="bet-odds-row">
+              <div class="odd-btn odd-yes" onclick="event.stopPropagation();openBetModal('O Zé Henrique vai chegar atrasado?',1.20,4.50,'SIM')">
+                <span class="odd-label">SIM</span>1.20x
+              </div>
+              <div class="odd-btn odd-no" onclick="event.stopPropagation();openBetModal('O Zé Henrique vai chegar atrasado?',1.20,4.50,'NÃO')">
+                <span class="odd-label">NÃO</span>4.50x
+              </div>
+            </div>
+            <div class="bet-volume"><span>👥 412 apostas</span><span>Vol: R$7.640</span></div>
+          </div>
+          <div class="bet-card" onclick="openBetModal('Futsal EFEI ganha da EEL?', 1.75, 2.30)">
+            <div class="bet-category">⚽ FUTSAL</div>
+            <div class="bet-question">Futsal EFEI ganha da EEL este fim de semana?</div>
+            <div class="bet-odds-row">
+              <div class="odd-btn odd-yes" onclick="event.stopPropagation();openBetModal('Futsal EFEI ganha da EEL?',1.75,2.30,'SIM')">
+                <span class="odd-label">SIM</span>1.75x
+              </div>
+              <div class="odd-btn odd-no" onclick="event.stopPropagation();openBetModal('Futsal EFEI ganha da EEL?',1.75,2.30,'NÃO')">
+                <span class="odd-label">NÃO</span>2.30x
+              </div>
+            </div>
+            <div class="bet-volume"><span>👥 198 apostas</span><span>Vol: R$3.920</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ÚLTIMAS APOSTAS -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">Últimas Apostas</div>
+          <span style="font-size:0.75rem;color:var(--text-muted);">Ao vivo</span>
+        </div>
+        <div class="ticker-wrap">
+          <div class="ticker" id="ticker"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <!-- RANKING -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">Ranking</div>
+          <span style="font-size:0.7rem;color:var(--text-muted);">TOP 7</span>
+        </div>
+        <div class="ranking-list">
+          <div class="rank-item">
+            <div class="rank-num gold">1</div>
+            <div class="rank-avatar" style="background:rgba(255,215,0,0.1);border-color:rgba(255,215,0,0.4);color:#ffd700;">MR</div>
+            <div class="rank-info"><div class="rank-name">MatheusRocket</div><div class="rank-wins">🏆 47 vitórias</div></div>
+            <div class="rank-profit">+R$2.840</div>
+          </div>
+          <div class="rank-item">
+            <div class="rank-num silver">2</div>
+            <div class="rank-avatar" style="background:rgba(192,192,192,0.1);border-color:rgba(192,192,192,0.3);color:#c0c0c0;">JB</div>
+            <div class="rank-info"><div class="rank-name">JoãoBets</div><div class="rank-wins">🏆 38 vitórias</div></div>
+            <div class="rank-profit">+R$2.150</div>
+          </div>
+          <div class="rank-item">
+            <div class="rank-num bronze">3</div>
+            <div class="rank-avatar" style="background:rgba(205,127,50,0.1);border-color:rgba(205,127,50,0.3);color:#cd7f32;">AS</div>
+            <div class="rank-info"><div class="rank-name">Ana777</div><div class="rank-wins">🏆 31 vitórias</div></div>
+            <div class="rank-profit">+R$1.780</div>
+          </div>
+          <div class="rank-item">
+            <div class="rank-num other">4</div>
+            <div class="rank-avatar" style="background:rgba(0,212,255,0.08);border-color:var(--border-blue);color:var(--neon-blue);">PV</div>
+            <div class="rank-info"><div class="rank-name">PedroVai</div><div class="rank-wins">🏆 27 vitórias</div></div>
+            <div class="rank-profit">+R$1.340</div>
+          </div>
+          <div class="rank-item">
+            <div class="rank-num other">5</div>
+            <div class="rank-avatar" style="background:rgba(160,32,240,0.08);border-color:rgba(160,32,240,0.3);color:#c060ff;">LF</div>
+            <div class="rank-info"><div class="rank-name">LucasFuria</div><div class="rank-wins">🏆 22 vitórias</div></div>
+            <div class="rank-profit">+R$980</div>
+          </div>
+          <div class="rank-item">
+            <div class="rank-num other">6</div>
+            <div class="rank-avatar" style="background:rgba(255,165,0,0.08);border-color:rgba(255,165,0,0.3);color:#ffa500;">CR</div>
+            <div class="rank-info"><div class="rank-name">Carol_RU</div><div class="rank-wins">🏆 19 vitórias</div></div>
+            <div class="rank-profit">+R$760</div>
+          </div>
+          <div class="rank-item">
+            <div class="rank-num other">7</div>
+            <div class="rank-avatar" style="background:rgba(0,255,136,0.08);border-color:rgba(0,255,136,0.3);color:var(--neon-green);">GS</div>
+            <div class="rank-info"><div class="rank-name">GabrielSorte</div><div class="rank-wins">🏆 15 vitórias</div></div>
+            <div class="rank-profit">+R$530</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE CHAT -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">Chat Ao Vivo</div>
+          <span class="live-badge">ONLINE</span>
+        </div>
+        <div class="chat-wrap">
+          <div class="chat-messages" id="chat-messages"></div>
+          <div class="chat-input-row">
+            <input type="text" class="chat-input" id="chat-input" placeholder="Mensagem..." onkeydown="if(event.key==='Enter')sendChat()">
+            <button class="chat-send" onclick="sendChat()">Enviar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== APOSTAS PAGE ===== -->
+<div id="page-bets" class="page">
+  <div class="bets-page-header">
+    <div class="bets-page-title">🎯 Apostas Universitárias</div>
+    <div class="bets-page-sub">Aposte nos acontecimentos mais épicos da EFEI</div>
+  </div>
+  <div class="bets-filters">
+    <button class="filter-btn active" onclick="filterBets(this,'all')">🔥 Todos</button>
+    <button class="filter-btn" onclick="filterBets(this,'ru')">🍽️ RU</button>
+    <button class="filter-btn" onclick="filterBets(this,'profs')">👨‍🏫 Professores</button>
+    <button class="filter-btn" onclick="filterBets(this,'futsal')">⚽ Futsal</button>
+    <button class="filter-btn" onclick="filterBets(this,'campus')">🏛️ Campus</button>
+    <button class="filter-btn" onclick="filterBets(this,'aula')">📚 Aulas</button>
+  </div>
+  <div class="bets-grid" id="bets-grid"></div>
+</div>
+
+<!-- ===== ROLETA PAGE ===== -->
+<div id="page-roulette" class="page">
+  <div class="roulette-page">
+    <div class="roulette-title">🎰 ROLETA EFEI777</div>
+    <div class="roulette-sub">VERMELHO · PRETO · VERDE</div>
+    <div class="roulette-layout">
+      <!-- ESQUERDA: HISTÓRICO -->
+      <div style="display:flex;flex-direction:column;gap:1rem;">
+        <div class="roulette-history">
+          <div class="hist-header">Histórico</div>
+          <div class="hist-balls" id="hist-balls"></div>
+        </div>
+        <div class="roulette-bet-panel">
+          <div class="rbet-header"><div class="rbet-title">Minhas Apostas</div></div>
+          <div style="padding:1rem;max-height:200px;overflow-y:auto;" id="my-bets-list">
+            <div style="color:var(--text-muted);font-size:0.8rem;text-align:center;padding:2rem 0;">Nenhuma aposta ainda</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CENTRO: ROLETA -->
+      <div class="roulette-center">
+        <div class="roulette-canvas-wrap">
+          <div class="roulette-pointer"></div>
+          <canvas id="roulette" width="400" height="400"></canvas>
+        </div>
+        <div class="roulette-result" id="roulette-result">
+          <div style="color:var(--text-muted);font-size:0.85rem;">Aguardando resultado...</div>
+        </div>
+        <button class="spin-btn" id="spin-btn" onclick="spinRoulette()">⚡ GIRAR</button>
+      </div>
+
+      <!-- DIREITA: PAINEL DE APOSTA -->
+      <div class="roulette-bet-panel">
+        <div class="rbet-header"><div class="rbet-title">Fazer Aposta</div></div>
+        <div class="rbet-body">
+          <div>
+            <div class="rbet-amount-label" style="margin-bottom:8px;">Escolha uma cor:</div>
+            <div class="rbet-options">
+              <button class="rbet-btn red" onclick="selectColor('red',this)">🔴<span class="rbet-label">2x</span></button>
+              <button class="rbet-btn black" onclick="selectColor('black',this)">⚫<span class="rbet-label">2x</span></button>
+              <button class="rbet-btn green" onclick="selectColor('green',this)">🟢<span class="rbet-label">14x</span></button>
+            </div>
+          </div>
+          <div>
+            <div class="rbet-amount-label">Valor da aposta:</div>
+            <div class="rbet-chips">
+              <button class="chip-btn" onclick="setChip(5,this)">R$5</button>
+              <button class="chip-btn" onclick="setChip(10,this)">R$10</button>
+              <button class="chip-btn" onclick="setChip(25,this)">R$25</button>
+              <button class="chip-btn" onclick="setChip(50,this)">R$50</button>
+              <button class="chip-btn" onclick="setChip(100,this)">R$100</button>
+            </div>
+          </div>
+          <div>
+            <input class="rbet-input" type="number" id="rbet-amount" value="10" min="1" placeholder="Valor personalizado">
+          </div>
+          <div style="background:var(--bg-card);border-radius:8px;padding:0.75rem;font-size:0.82rem;">
+            <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+              <span style="color:var(--text-muted);">Cor selecionada:</span>
+              <span id="sel-color-display" style="color:var(--text-primary);">—</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+              <span style="color:var(--text-muted);">Ganho potencial:</span>
+              <span id="potential-win" style="color:var(--neon-green);font-family:'Share Tech Mono',monospace;">—</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;">
+              <span style="color:var(--text-muted);">Saldo:</span>
+              <span id="rbet-balance" style="color:var(--text-primary);font-family:'Share Tech Mono',monospace;">R$ 250,00</span>
+            </div>
+          </div>
+          <button class="rbet-place-btn" onclick="placeBet()">CONFIRMAR APOSTA</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="bet-modal">
+  <div class="modal-box">
+    <div class="modal-title">🎯 Fazer Aposta</div>
+    <div class="modal-question" id="modal-question"></div>
+    <div style="display:flex;gap:10px;margin-bottom:1rem;">
+      <div style="flex:1;background:rgba(0,212,255,0.08);border:1px solid rgba(0,212,255,0.3);border-radius:8px;padding:0.75rem;text-align:center;">
+        <div style="font-size:0.65rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;">SIM</div>
+        <div style="font-family:'Orbitron',monospace;font-size:1.2rem;color:var(--neon-blue);" id="modal-odd-yes"></div>
+      </div>
+      <div style="flex:1;background:rgba(255,43,78,0.08);border:1px solid rgba(255,43,78,0.3);border-radius:8px;padding:0.75rem;text-align:center;">
+        <div style="font-size:0.65rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;">NÃO</div>
+        <div style="font-family:'Orbitron',monospace;font-size:1.2rem;color:var(--neon-red);" id="modal-odd-no"></div>
+      </div>
+    </div>
+    <div class="modal-input-group">
+      <label class="modal-label">Sua escolha:</label>
+      <div style="display:flex;gap:8px;">
+        <button id="choice-yes" style="flex:1;padding:10px;border-radius:6px;border:2px solid rgba(0,212,255,0.3);background:transparent;color:var(--text-secondary);font-family:'Rajdhani';font-weight:700;cursor:pointer;font-size:0.9rem;transition:all 0.2s;" onclick="selectChoice('SIM')">✅ SIM</button>
+        <button id="choice-no" style="flex:1;padding:10px;border-radius:6px;border:2px solid rgba(255,43,78,0.3);background:transparent;color:var(--text-secondary);font-family:'Rajdhani';font-weight:700;cursor:pointer;font-size:0.9rem;transition:all 0.2s;" onclick="selectChoice('NÃO')">❌ NÃO</button>
+      </div>
+    </div>
+    <div class="modal-input-group">
+      <label class="modal-label">Valor da aposta (R$):</label>
+      <input type="number" class="modal-input" id="modal-amount" value="10" min="1">
+    </div>
+    <div class="modal-btns">
+      <button class="modal-cancel" onclick="closeModal()">Cancelar</button>
+      <button class="modal-confirm" onclick="confirmBet()">⚡ APOSTAR</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- Cole o JavaScript aqui dentro de <script></script> -->
+</body>
+</html>
